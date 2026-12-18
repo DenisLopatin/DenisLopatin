@@ -79,6 +79,12 @@ In active development.
 
   <a href="https://railwaytoday.ru/"><img src="https://img.shields.io/badge/railwaytoday.ru-%E2%86%92-58A6FF?style=for-the-badge&labelColor=161b22" alt="railwaytoday.ru" /></a>
 
+  <p>
+    <b>WC3Strategy</b> is a fan site with a long history, existing since 2012..
+  </p>
+
+<a href="https://wc3strategy.com"><img src="https://img.shields.io/badge/wc3strategy.com-%E2%86%92-58A6FF?style=for-the-badge&labelColor=161b22" alt="wc3strategy.com" /></a>
+
   <h3>Work</h3>
 
   <p>
