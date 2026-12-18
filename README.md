@@ -44,7 +44,6 @@ In active development.
 
 <details>
   <summary><b>Portfolio</b></summary>
-  <br />
 
   <h3>Method</h3>
 
@@ -65,9 +64,6 @@ In active development.
 
   <a href="https://metapraxis.site/"><img src="https://img.shields.io/badge/metapraxis.site-%E2%86%92-58A6FF?style=for-the-badge&labelColor=161b22" alt="metapraxis.site" /></a>
 
-  <br clear="both" />
-  <br />
-
   <h3>Railway</h3>
 
   <p>
@@ -81,16 +77,7 @@ In active development.
     routes with transfers, station boards and price history, updated daily.
   </p>
 
-  <p>
-    <b>Povagonam</b> is a ticket booking portal: train search, seat selection on a carriage plan
-    and electronic tickets in a personal account.
-  </p>
-
   <a href="https://railwaytoday.ru/"><img src="https://img.shields.io/badge/railwaytoday.ru-%E2%86%92-58A6FF?style=for-the-badge&labelColor=161b22" alt="railwaytoday.ru" /></a>
-  <a href="https://povagonam.ru/"><img src="https://img.shields.io/badge/povagonam.ru-%E2%86%92-58A6FF?style=for-the-badge&labelColor=161b22" alt="povagonam.ru" /></a>
-
-  <br />
-  <br />
 
   <h3>Work</h3>
 
@@ -102,8 +89,13 @@ In active development.
 
   <a href="https://corpmech.ru/"><img src="https://img.shields.io/badge/corpmech.ru-%E2%86%92-58A6FF?style=for-the-badge&labelColor=161b22" alt="corpmech.ru" /></a>
 
-  <br />
-  <br />
+  <p>
+    <b>Povagonam</b> is a ticket booking portal: train search, seat selection on a carriage plan
+    and electronic tickets in a personal account.
+  </p>
+
+  <a href="https://povagonam.ru/"><img src="https://img.shields.io/badge/povagonam.ru-%E2%86%92-58A6FF?style=for-the-badge&labelColor=161b22" alt="povagonam.ru" /></a>
+
 </details>
 
 <details>
